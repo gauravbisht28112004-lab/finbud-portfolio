@@ -2,67 +2,23 @@ import { useEffect } from "react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import HoverLinks from "./HoverLinks";
 import { gsap } from "gsap";
+import { ScrollSmoother } from "gsap/ScrollSmoother";
 import "./styles/Navbar.css";
 
-gsap.registerPlugin(ScrollTrigger);
-
-type SimpleSmoother = {
-  paused: (value?: boolean) => boolean | void;
-  scrollTop: (value?: number) => number | void;
-  scrollTo: (target: string | Element, smooth?: boolean) => void;
-  kill: () => void;
-};
-
-export let smoother: SimpleSmoother;
-
-const createSmoother = (): SimpleSmoother => {
-  let isPaused = false;
-
-  return {
-    paused(value?: boolean) {
-      if (typeof value === "boolean") {
-        isPaused = value;
-        document.body.style.overflow = value ? "hidden" : "";
-        return;
-      }
-      return isPaused;
-    },
-
-    scrollTop(value?: number) {
-      if (typeof value === "number") {
-        window.scrollTo({ top: value, behavior: "auto" });
-        return;
-      }
-      return window.scrollY;
-    },
-
-    scrollTo(target: string | Element, smooth = true) {
-      if (typeof target === "string") {
-        const element = document.querySelector(target);
-        if (element) {
-          element.scrollIntoView({
-            behavior: smooth ? "smooth" : "auto",
-            block: "start",
-          });
-        }
-        return;
-      }
-
-      target.scrollIntoView({
-        behavior: smooth ? "smooth" : "auto",
-        block: "start",
-      });
-    },
-
-    kill() {
-      document.body.style.overflow = "";
-    },
-  };
-};
+gsap.registerPlugin(ScrollSmoother, ScrollTrigger);
+export let smoother: ScrollSmoother;
 
 const Navbar = () => {
   useEffect(() => {
-    smoother = createSmoother();
+    smoother = ScrollSmoother.create({
+      wrapper: "#smooth-wrapper",
+      content: "#smooth-content",
+      smooth: 1.7,
+      speed: 1.7,
+      effects: true,
+      autoResize: true,
+      ignoreMobileResize: true,
+    });
 
     smoother.scrollTop(0);
     smoother.paused(true);
@@ -74,9 +30,8 @@ const Navbar = () => {
         e.preventDefault();
         const elem = e.currentTarget as HTMLAnchorElement;
         const section = elem.getAttribute("data-href");
-
         if (section) {
-          smoother.scrollTo(section, true);
+          smoother.scrollTo(section, true, "top top");
         }
       }
     };
@@ -86,7 +41,7 @@ const Navbar = () => {
     });
 
     const handleResize = () => {
-      ScrollTrigger.refresh();
+      ScrollSmoother.refresh(true);
     };
 
     window.addEventListener("resize", handleResize);
