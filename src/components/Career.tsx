@@ -5,8 +5,8 @@ const Career = () => {
     <div className="career-section section-container">
       <div className="career-container">
         <h2>
-          My career <span>&</span>
-          <br /> experience
+          What I <span>Do</span>
+          <br /> Services
         </h2>
 
         <div className="career-info">
@@ -14,37 +14,66 @@ const Career = () => {
             <div className="career-dot"></div>
           </div>
 
-          {/* V2 Retail */}
+          {/* 1. Loan Services */}
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Frontend Developer</h4>
-                <h5>V2 Retail</h5>
+                <h4>Loan Services</h4>
+                <h5>Personal & Business Loans</h5>
               </div>
-              <h3>Sep 2025 - Nov 2025</h3>
             </div>
             <p>
-              Worked as a Frontend Developer building responsive and
-              user-friendly web interfaces. Developed reusable UI components
-              using modern JavaScript frameworks and improved overall user
-              experience and performance.
+              Providing assistance to individuals and businesses in securing
+              personal and business loans through trusted banking partners and NBFC's.
+              Focused on simplifying the process with smooth documentation,
+              quick approvals, and reliable support.
             </p>
           </div>
 
-          {/* Finbud Financial */}
+          {/* 2. Financial Solutions */}
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Full Stack Developer</h4>
-                <h5>Finbud Financial</h5>
+                <h4>Financial Solutions</h4>
+                <h5>Loan & Overdraft Support</h5>
               </div>
-              <h3>Jan 2026 - Present</h3>
             </div>
             <p>
-              Currently working as a Full Stack Developer, building scalable and
-              secure web applications. Handling both frontend and backend
-              development, API integration, and delivering end-to-end solutions
-              for financial platforms.
+              Offering loan and overdraft solutions by connecting clients with
+              banks and NBFC's based on their financial needs. Ensuring a seamless
+              experience with expert guidance, efficient processing, and
+              tailored credit solutions.
+            </p>
+          </div>
+
+          {/* 3. Credit Consulting */}
+          <div className="career-info-box">
+            <div className="career-info-in">
+              <div className="career-role">
+                <h4>Credit Consulting</h4>
+                <h5>Eligibility & Guidance</h5>
+              </div>
+            </div>
+            <p>
+              Helping clients understand their financial position and choose the
+              right credit options. Providing guidance on eligibility,
+              documentation, and improving chances of approval for various
+              financial products.
+            </p>
+          </div>
+
+          {/* 4. Banking Support */}
+          <div className="career-info-box">
+            <div className="career-info-in">
+              <div className="career-role">
+                <h4>Banking Support</h4>
+                <h5>End-to-End Assistance</h5>
+              </div>
+            </div>
+            <p>
+              Assisting clients throughout the entire banking process and NBFC's, from
+              application to approval. Ensuring proper coordination with banks and NBFC's,
+              accurate documentation, and a smooth, hassle-free experience.
             </p>
           </div>
         </div>

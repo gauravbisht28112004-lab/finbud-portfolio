@@ -6,27 +6,39 @@ import { MdArrowBack, MdArrowForward } from "react-icons/md";
 const projects = [
   {
     title: "Finbud Financial",
-    category: "Financial Services Website",
-    tools: "React.js, JavaScript, CSS, API Integration",
+    category: "Financial Services Platform",
+    description:
+      "A platform designed to help individuals and businesses access loans and credit solutions through trusted banking partners with smooth guidance and fast processing.",
+    tools:
+      "Loan Assistance, Credit Solutions, Overdraft Support, Client Consultation, Bank Coordination",
     image: "/images/finbudfinancial.png",
   },
   {
-    title: "Finbud Careers",
-    category: "Career Portal Website",
-    tools: "React.js, JavaScript, CSS, Responsive Design",
-    image: "/images/finbudcareers.png",
+    title: "Loan Support Services",
+    category: "Loan Processing & Assistance",
+    description:
+      "A service-focused platform that simplifies the loan journey by helping clients with application support, documentation, and coordination for quicker approvals.",
+    tools:
+      "Personal Loans, Business Loans, Documentation Support, Application Guidance, Approval Assistance",
+    image: "/images/loanservices.png",
   },
   {
-    title: "Heal Mind",
-    category: "Mental Wellness Project",
-    tools: "React.js, Node.js, MongoDB",
-    image: "/images/healmind.png",
+    title: "Credit Advisory",
+    category: "Credit & Financial Guidance",
+    description:
+      "A finance support solution built to guide clients toward suitable credit options based on their needs, eligibility, and financial goals.",
+    tools:
+      "Credit Guidance, Eligibility Support, Financial Consultation, Tailored Solutions, Client Assistance",
+    image: "/images/creditadvisory.png",
   },
   {
-    title: "Face Recognition Model",
-    category: "AI / Computer Vision Project",
-    tools: "Python, OpenCV, Machine Learning",
-    image: "/images/facerecognition.png",
+    title: "Banking Support",
+    category: "Client Banking Assistance",
+    description:
+      "A support-driven solution that helps clients throughout the banking process with proper coordination, clear guidance, and reliable end-to-end assistance.",
+    tools:
+      "Bank Coordination, Documentation Help, Overdraft Support, Smooth Processing, Reliable Service",
+    image: "/images/banking-support.png",
   },
 ];
 
@@ -99,12 +111,15 @@ const Work = () => {
 
                       <div className="carousel-details">
                         <h4>{project.title}</h4>
-                        <p className="carousel-category">
-                          {project.category}
-                        </p>
+                        <p className="carousel-category">{project.category}</p>
 
                         <div className="carousel-tools">
-                          <span className="tools-label">Tools & Features</span>
+                          <span className="tools-label">Overview</span>
+                          <p>{project.description}</p>
+                        </div>
+
+                        <div className="carousel-tools">
+                          <span className="tools-label">Services & Features</span>
                           <p>{project.tools}</p>
                         </div>
                       </div>

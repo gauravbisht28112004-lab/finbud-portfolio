@@ -3,32 +3,34 @@ import "./styles/Landing.css";
 
 const Landing = ({ children }: PropsWithChildren) => {
   return (
-    <>
-      <div className="landing-section" id="landingDiv">
-        <div className="landing-container">
-          <div className="landing-intro">
-            <h2>Hello! I'm</h2>
-            <h1>
-              GAURAV
-              <br />
-              <span>BISHT</span>
-            </h1>
-          </div>
-          <div className="landing-info">
-            <h3>A Full Stack</h3>
+    <div className="landing-section" id="landingDiv">
+      <div className="landing-container">
+        <div className="landing-intro">
+          <h2>Hello! I'm</h2>
+          <h1>
+            FinBud
+            <br />
+            <span>Financial</span>
+          </h1>
+        </div>
+
+        <div className="landing-info">
+          <h3>A Loan Expert</h3>
+
+          <div className="landing-role-block">
             <h2 className="landing-info-h2">
-              <div className="landing-h2-1">Developer</div>
-              <div className="landing-h2-2">Engineer</div>
+              <span className="landing-h2-1">FINANCIAL</span>
             </h2>
-            <h2>
-              <div className="landing-h2-info">Engineer</div>
-              <div className="landing-h2-info-1">Developer</div>
+
+            <h2 className="landing-info-h2 second-line">
+              <span className="landing-h2-2">CONSULTANT</span>
             </h2>
           </div>
         </div>
-        {children}
       </div>
-    </>
+
+      {children}
+    </div>
   );
 };
 

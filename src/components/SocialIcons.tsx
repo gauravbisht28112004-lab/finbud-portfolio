@@ -1,5 +1,4 @@
 import {
-  FaGithub,
   FaInstagram,
   FaLinkedinIn,
   FaWhatsapp,
@@ -73,19 +72,11 @@ const SocialIcons = () => {
   return (
     <div className="icons-section">
       <div className="social-icons" data-cursor="icons" id="social">
-        <span>
-          <a
-            href="https://github.com/gauravbisht28112004-lab"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <FaGithub />
-          </a>
-        </span>
 
+        {/* LinkedIn */}
         <span>
           <a
-            href="https://www.linkedin.com/in/gaurav-bisht-11971826a"
+            href="https://www.linkedin.com/in/finbud-financial-6912593b8?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
             target="_blank"
             rel="noreferrer"
           >
@@ -93,9 +84,10 @@ const SocialIcons = () => {
           </a>
         </span>
 
+        {/* WhatsApp */}
         <span>
           <a
-            href="https://wa.me/919368147856"
+            href="https://wa.me/919540303660"
             target="_blank"
             rel="noreferrer"
           >
@@ -103,17 +95,20 @@ const SocialIcons = () => {
           </a>
         </span>
 
+        {/* Instagram */}
         <span>
           <a
-            href="https://www.instagram.com/gauravvv_0506"
+            href="https://www.instagram.com/finbud_financial"
             target="_blank"
             rel="noreferrer"
           >
             <FaInstagram />
           </a>
         </span>
+
       </div>
 
+      {/* Resume Button */}
       <a
         className="resume-button"
         href="#"

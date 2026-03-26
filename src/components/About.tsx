@@ -6,9 +6,7 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          I am a Full Stack Developer who loves creating responsive and dynamic web applications. I work with technologies like React, Node.js, and modern JavaScript to build efficient and scalable solutions.
-
-I am constantly learning and improving my skills, and I enjoy turning ideas into real-world applications.
+          “I am passionate about helping individuals and businesses access the right financial solutions. At Finbud Financial, I assist clients in connecting with banks and NBFC's for loans and overdraft facilities, ensuring a smooth and reliable process. My goal is to simplify finance and help clients make informed borrowing decisions.”
 </p>
       </div>
     </div>

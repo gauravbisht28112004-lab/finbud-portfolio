@@ -11,17 +11,25 @@ import {
   RapierRigidBody,
 } from "@react-three/rapier";
 
+// ✅ YOUR BANK LOGOS (UPDATED)
 const textureLoader = new THREE.TextureLoader();
+
 const imageUrls = [
-  "/images/react2.webp",
-  "/images/next2.webp",
-  "/images/node2.webp",
-  "/images/express.webp",
-  "/images/mongo.webp",
-  "/images/mysql.webp",
-  "/images/typescript.webp",
-  "/images/javascript.webp",
+  "/logos/hdfc.png",
+  "/logos/icici.png",
+  "/logos/axis.png",
+  "/logos/kotak.png",
+  "/logos/bajaj.png",
+  "/logos/tata.png",
+  "/logos/indusind.png",
+  "/logos/pnb.png",
+  "/logos/idfc.png",
+  "/logos/bob.png",
+  "/logos/canara.png",
+  "/logos/yes.png",
 ];
+
+// Load textures
 const textures = imageUrls.map((url) => textureLoader.load(url));
 
 const sphereGeometry = new THREE.SphereGeometry(1, 28, 28);
@@ -135,6 +143,7 @@ const TechStack = () => {
         .getBoundingClientRect().top;
       setIsActive(scrollY > threshold);
     };
+
     document.querySelectorAll(".header a").forEach((elem) => {
       const element = elem as HTMLAnchorElement;
       element.addEventListener("click", () => {
@@ -146,29 +155,35 @@ const TechStack = () => {
         }, 1000);
       });
     });
+
     window.addEventListener("scroll", handleScroll);
     return () => {
       window.removeEventListener("scroll", handleScroll);
     };
   }, []);
+
+  // ✅ MATERIAL WITH BETTER LOGO LOOK
   const materials = useMemo(() => {
     return textures.map(
       (texture) =>
         new THREE.MeshPhysicalMaterial({
           map: texture,
+          transparent: true,
           emissive: "#ffffff",
           emissiveMap: texture,
-          emissiveIntensity: 0.3,
-          metalness: 0.5,
-          roughness: 1,
-          clearcoat: 0.1,
+          emissiveIntensity: 0.4,
+          metalness: 0.3,
+          roughness: 0.8,
+          clearcoat: 0.2,
         })
     );
   }, []);
 
   return (
     <div className="techstack">
-      <h2> My Techstack</h2>
+      <h2>
+        My <span>Banks & NBFC's</span>
+      </h2>
 
       <Canvas
         shadows
@@ -178,6 +193,7 @@ const TechStack = () => {
         className="tech-canvas"
       >
         <ambientLight intensity={1} />
+
         <spotLight
           position={[20, 20, 25]}
           penumbra={1}
@@ -186,23 +202,30 @@ const TechStack = () => {
           castShadow
           shadow-mapSize={[512, 512]}
         />
+
         <directionalLight position={[0, 5, -4]} intensity={2} />
+
         <Physics gravity={[0, 0, 0]}>
           <Pointer isActive={isActive} />
+
           {spheres.map((props, i) => (
             <SphereGeo
               key={i}
               {...props}
-              material={materials[Math.floor(Math.random() * materials.length)]}
+              material={
+                materials[Math.floor(Math.random() * materials.length)]
+              }
               isActive={isActive}
             />
           ))}
         </Physics>
+
         <Environment
           files="/models/char_enviorment.hdr"
           environmentIntensity={0.5}
           environmentRotation={[0, 4, 2]}
         />
+
         <EffectComposer enableNormalPass={false}>
           <N8AO color="#0f002c" aoRadius={2} intensity={1.15} />
         </EffectComposer>

@@ -13,21 +13,18 @@ const Contact = () => {
             <h4>Email</h4>
             <p>
               <a
-                href="mailto:gauravbisht28112004@gmail.com"
+                href="mailto:akash@finbudfinancial.com"
                 data-cursor="disable"
               >
-                gauravbisht28112004@gmail.com
+                akash@finbudfinancial.com
               </a>
             </p>
 
-            <h4>Education</h4>
-            <p>BTech in Computer Science (AIML)</p>
-
             <h4>Phone</h4>
-            <p>+91 9368147856</p>
+            <p>+91 9540303660</p>
 
             <h4>Availability</h4>
-            <p>Open to Opportunities</p>
+            <p>Open 24/7</p>
           </div>
 
           {/* Social Section */}
@@ -35,17 +32,7 @@ const Contact = () => {
             <h4>Social</h4>
 
             <a
-              href="https://github.com/gauravbisht28112004-lab"
-              target="_blank"
-              rel="noreferrer"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Github <MdArrowOutward />
-            </a>
-
-            <a
-              href="https://www.linkedin.com/in/gaurav-bisht-11971826a"
+              href="https://www.linkedin.com/in/finbud-financial-6912593b8?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
@@ -55,7 +42,7 @@ const Contact = () => {
             </a>
 
             <a
-              href="https://www.instagram.com/gauravvv_0506"
+              href="https://www.instagram.com/finbud_financial"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
@@ -65,7 +52,7 @@ const Contact = () => {
             </a>
 
             <a
-              href="https://wa.me/919368147856"
+              href="https://wa.me/919540303660"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
@@ -78,7 +65,7 @@ const Contact = () => {
           {/* Footer Section */}
           <div className="contact-box">
             <h2>
-              Designed and Developed <br /> by <span>Gaurav Bisht</span>
+              Designed and Developed <br /> by <span>FinBud Financial</span>
             </h2>
 
             <h5>
